@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI';
+}
+
+body {
+    font-family: 'Segoe UI';
+    background-color: white;
+}
+
+.navigasi{
+    background-color: #18264b;
+    color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 95%;
+    height: 75px;
+    padding: 0 40px;
+    border-radius: 50px;
+}
+.logo h2{
+   color: white;
+   font-size: 40px;
+}
+
+.menu{
+    font-weight: bold;
+    
+}
+ 
+.menu ul {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.menu ul li{
+    list-style: none;
+    margin: 0;
+
+}
+ 
+.menu ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+.one li a{
+background-color: #5cbcff;
+border-radius: 30px;
+color: #18264b !important;
+padding: 12px 28px;
+margin-left: 50px;
+}
+
+.menu ul li a:hover{
+    color: #bde0fe;
+}
+
+.banner {
+    background-color: #375da3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 20px auto;
+    width: 95%;
+    min-height: 750px;
+    border-bottom-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+    padding-top: 25px;
+}
+
+.banner img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    border: 6px white solid;
+    padding: 8px;
+    margin-top: 60px;
+}
+
+.banner h1{
+    font-size: 85px;
+    color:lightblue;
+    line-height: 80px;
+    margin-top: 30px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.banner p {
+    color: white;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.banner button {
+    background-color: #f0d794;
+    padding: 10px 75px;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    margin-top: 35px;
+    color: #7d95c9;
+    font-size: 29px;
+    width: 380px;
+    height: 65px;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.banner button:hover{
+    cursor: pointer;
+    background: #fff8e7;
+    transform: scale(1.03);
+}
+
+/* CERITA SINGKAT*/
+
+.tentang{
+    width:90%;
+    margin:80px auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:80px;
+}
+
+.foto img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    background:#f7e79d;
+    border:8px solid;
+}
+
+.isi{
+    width:600px;
+}
+
+.isi h2{
+    font-size:48px;
+    color:#3b3b3b;
+    margin-bottom:20px;
+}
+
+.isi p{
+    font-size:20px;
+    color:#666;
+    text-align:justify;
+    line-height:35px;
+}
+
+/* Bagian card pendidikan */
+
+.box-pendidikan, .box-softskill{
+    display: flex;
+    gap: 30px;
+    justify-content: space-evenly;
+}
+
+
+.box-anak{
+    background-color:lightgrey;
+    width: 300px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 10px ;
+    gap: 10px;
+    border-radius: 10px;
+}
+
+.judul-label{
+    text-align: center;
+    margin: 30px 0;
+}
+
+.box-anak:hover{
+    background-color: #9ec4e6;
+    color: white;
+    cursor: pointer;
+}
+
+/*KONTAK*/
+
+.kontak{
+    width:95%;
+    margin:80px auto;
+
+    background:linear-gradient(90deg,#4da8e8,#16396d);
+
+    border-radius:35px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:45px 60px;
+}
+
+.kontak-kiri{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.kontak-kiri img{
+    width:110px;
+}
+
+.kontak-text h2{
+    color:white;
+    font-size:48px;
+    margin-bottom:8px;
+}
+
+.kontak-text h3{
+    color:#ffe0a8;
+    font-size:42px;
+}
+
+.kontak-kanan button{
+
+    width:260px;
+    height:65px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#dff5cf;
+
+    color:#1d2b4d;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.kontak-kanan button:hover{
+    background:white;
+    cursor:pointer;
+    transform:scale(1.05);
+}
+
+/*=========================
+        FOOTER
+==========================*/
+
+footer{
+
+    margin-top:50px;
+
+    background:#184d86;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
